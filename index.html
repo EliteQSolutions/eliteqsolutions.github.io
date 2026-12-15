@@ -1,278 +1,172 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Elite Q Solutions | Research, Evidence & Business Opportunity Qualification</title>
-    <meta name="description" content="Elite Q Solutions LLC is a technology-enabled research and opportunity-qualification company. We organize source-cited evidence, evaluate operational inefficiencies, and help determine when specialized solutions or partners may be a fit.">
-    
-    <!-- Open Graph -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://eliteqsolutions.com/">
-    <meta property="og:title" content="Elite Q Solutions | Research, Evidence & Opportunity Qualification">
-    <meta property="og:description" content="Source-cited research, evidence organization, and disciplined qualification of business problems and solution opportunities.">
-    <meta property="og:image" content="https://eliteqsolutions.com/images/EliteLogo.jpg">
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elite Q Solutions LLC | Enterprise ITSM Knowledge Management &amp; Technical Documentation</title>
+<meta name="description" content="Elite Q Solutions LLC helps defense and enterprise IT teams clear ServiceNow and SharePoint knowledge-base backlogs, standardize SOPs, and accelerate service-desk resolution. Remote, C2C or fixed-scope.">
+<meta name="theme-color" content="#0b1b33">
+<link rel="canonical" href="https://eliteqsolutions.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://eliteqsolutions.com/">
+<meta property="og:title" content="Elite Q Solutions LLC | Enterprise ITSM Knowledge Management &amp; Technical Documentation">
+<meta property="og:description" content="ServiceNow and SharePoint knowledge-base migration, SOP standardization, and service-desk enablement. Remote, C2C or fixed-scope.">
+<style>
+:root{
+  --navy:#0b1b33;
+  --navy-2:#12284a;
+  --slate:#475569;
+  --slate-2:#64748b;
+  --line:#e2e8f0;
+  --bg:#f8fafc;
+  --white:#fff;
+  --accent:#2bb3a3;
+  --accent-dark:#1d8a7d;
+  --max:1080px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  color:var(--navy);background:var(--white);line-height:1.6;font-size:17px;
+}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+
+/* Hero */
+.hero{
+  background:linear-gradient(160deg,var(--navy) 0%,var(--navy-2) 100%);
+  color:var(--white);padding:72px 0 80px;
+}
+.brand{
+  display:inline-block;font-size:.85rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent);padding-bottom:6px;border-bottom:2px solid var(--accent);margin-bottom:28px;
+}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3rem);line-height:1.15;font-weight:750;letter-spacing:-.01em;max-width:18em}
+.hero p{margin-top:22px;max-width:44em;font-size:clamp(1.02rem,2vw,1.18rem);color:#cbd5e1}
+.cta{margin-top:36px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.btn{
+  display:inline-block;text-decoration:none;font-weight:650;font-size:1rem;
+  padding:14px 28px;border-radius:6px;min-height:48px;line-height:1.3;
+  transition:background .15s,color .15s,border-color .15s;
+}
+.btn-primary{background:var(--accent);color:var(--navy)}
+.btn-primary:hover{background:#4cc9ba}
+.btn-secondary{border:2px solid #475f85;color:var(--white)}
+.btn-secondary:hover{border-color:var(--accent);color:var(--accent)}
+
+/* Sections */
+section.block{padding:72px 0}
+section.alt{background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+h2{font-size:clamp(1.5rem,3vw,2rem);line-height:1.25;font-weight:720;letter-spacing:-.01em}
+.eyebrow{font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-dark);margin-bottom:10px}
+.lead{margin-top:12px;color:var(--slate);max-width:42em}
+
+.grid{margin-top:36px;display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{
+  background:var(--white);border:1px solid var(--line);border-top:4px solid var(--accent);
+  border-radius:8px;padding:26px 24px;box-shadow:0 1px 2px rgba(11,27,51,.04);
+}
+.card .num{font-size:.8rem;font-weight:700;color:var(--accent-dark);letter-spacing:.08em}
+.card h3{margin:6px 0 10px;font-size:1.1rem;line-height:1.3}
+.card p{color:var(--slate);font-size:.98rem}
+
+/* Background */
+.facts{margin-top:32px;list-style:none;display:grid;gap:18px}
+.facts li{
+  background:var(--white);border:1px solid var(--line);border-left:4px solid var(--navy);
+  border-radius:8px;padding:20px 22px;color:var(--slate);
+}
+.facts strong{color:var(--navy)}
+
+/* Footer */
+footer{background:var(--navy);color:#cbd5e1;padding:44px 0;font-size:.95rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px 48px;justify-content:space-between}
+footer strong{color:var(--white)}
+footer a{color:#cbd5e1;text-decoration:underline;text-underline-offset:3px}
+footer a:hover{color:var(--accent)}
+footer .copy{flex-basis:100%;border-top:1px solid #243a5e;padding-top:20px;font-size:.88rem;color:#94a3b8}
+
+@media (max-width:600px){
+  body{font-size:16px}
+  .hero{padding:52px 0 56px}
+  section.block{padding:52px 0}
+  .btn{width:100%;text-align:center}
+  .cta{flex-direction:column;align-items:stretch}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
 </head>
 <body>
-    <header class="glass-nav">
-        <div class="container nav-content">
-            <a href="#" class="logo">
-                Elite Q <span>Solutions</span>
-            </a>
-            <nav>
-                <a href="#business">Business Solutions</a>
-                <a href="#services">Research Services</a>
-                <a href="case-studies.html">Examples</a>
-                <a href="attorneys.html">For Attorneys</a>
-                <a href="articles.html">Articles</a>
-                <a href="#about">About</a>
-                <a href="#contact" class="btn-primary" style="margin-left: 2.5rem;">Contact</a>
-            </nav>
-        </div>
-    </header>
 
-    <main>
-        <!-- Hero Section -->
-        <section class="hero container">
-            <div class="hero-text">
-                <div style="display:flex;gap:0.5rem;margin-bottom:1.5rem;flex-wrap:wrap;">
-                    <span style="background:rgba(37,99,235,0.1);color:var(--accent-primary);padding:0.3rem 0.8rem;border-radius:999px;font-size:0.78rem;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;">Business Research</span>
-                    <span style="background:rgba(37,99,235,0.1);color:var(--accent-primary);padding:0.3rem 0.8rem;border-radius:999px;font-size:0.78rem;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;">Opportunity Qualification</span>
-                    <span style="background:rgba(37,99,235,0.1);color:var(--accent-primary);padding:0.3rem 0.8rem;border-radius:999px;font-size:0.78rem;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;">Source-Cited Evidence</span>
-                </div>
-                <h1>Evidence first.<br><span class="highlight">Better business decisions.</span></h1>
-                <p>Elite Q Solutions LLC is a technology-enabled research and opportunity-qualification company. We organize fragmented information into source-cited decision support, investigate measurable operational inefficiencies, and help determine when specialized technology or service partners may be a fit.</p>
-                <div class="hero-actions">
-                    <a href="#business" class="btn-primary">Explore Business Solutions</a>
-                    <a href="attorneys.html" class="btn-secondary" style="border: 2px solid var(--accent-primary); color: var(--accent-primary); display: flex; align-items: center; justify-content: center; gap: 0.5rem; text-decoration: none; padding: 1rem 2rem; border-radius: 4px; font-weight: 600; transition: all 0.2s ease;">
-                        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"></path></svg>
-                        For Attorneys
-                    </a>
-                </div>
-            </div>
-            <div class="hero-visual">
-                <div class="doc-stack">
-                    <div class="doc-card doc-card-1"></div>
-                    <div class="doc-card doc-card-2"></div>
-                    <div class="doc-card doc-card-3">
-                        <div style="margin-bottom: 2rem;">
-                            <span style="font-family: var(--font-heading); font-size: 1.5rem; color: var(--accent-primary); font-weight: 700;">Research Brief</span>
-                            <span style="display: block; font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px; margin-top: 0.5rem;">Source-Cited Decision Support</span>
-                        </div>
-                        <div class="doc-line"></div>
-                        <div class="doc-line accent"></div>
-                        <div class="doc-line"></div>
-                        <div class="doc-line" style="width: 70%;"></div>
-                    </div>
-                </div>
-            </div>
-        </section>
+<header class="hero">
+  <div class="wrap">
+    <span class="brand">Elite Q Solutions LLC</span>
+    <h1>Enterprise ITSM Knowledge Management &amp; Technical Documentation</h1>
+    <p>Helping defense and enterprise IT teams clear ServiceNow and SharePoint knowledge-base backlogs, standardize SOPs, and accelerate service-desk resolution&mdash;delivered remotely on flexible C2C or fixed-scope engagements.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="mailto:qualla.t@eliteqsolutions.com?subject=January%20C2C%20Documentation%20Inquiry">Discuss a Project</a>
+      <a class="btn btn-secondary" href="https://www.linkedin.com/in/qualla-t" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </div>
+  </div>
+</header>
 
-        <!-- Business Solutions -->
-        <section id="business" class="services container">
-            <h2 class="section-title">Business Research & Opportunity Qualification</h2>
-            <p class="section-subtitle">We research business problems before recommending a solution. The goal is to identify measurable friction, qualify whether it is material, and determine whether a specialized provider is actually a fit.</p>
-            <div class="grid">
-                <div class="service-card">
-                    <div class="icon">01.</div>
-                    <h3>Operational Cost & Leakage Research</h3>
-                    <p>We examine public and client-provided information for signs of avoidable cost, fragmented workflows, renewal exposure, vendor sprawl, or other measurable operating inefficiencies.</p>
-                </div>
-                <div class="service-card">
-                    <div class="icon">02.</div>
-                    <h3>Opportunity Qualification</h3>
-                    <p>We separate real problems from weak signals by checking business need, decision authority, timing, scope, and the evidence supporting the opportunity before an introduction is made.</p>
-                </div>
-                <div class="service-card">
-                    <div class="icon">03.</div>
-                    <h3>Technology & Service Partner Fit</h3>
-                    <p>When a researched problem matches a specialized provider, we can facilitate a qualified introduction. We do not represent a provider, guarantee savings, or recommend a solution without first establishing fit.</p>
-                </div>
-            </div>
-            <p class="section-subtitle" style="margin-top:2rem;">Current research includes SaaS and procurement-related operational inefficiency, alongside our established source-cited public-record research service.</p>
-        </section>
+<main>
+  <section class="block" id="capabilities" aria-labelledby="cap-h">
+    <div class="wrap">
+      <p class="eyebrow">Core Capabilities</p>
+      <h2 id="cap-h">Knowledge that technicians can actually find and use</h2>
+      <div class="grid">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>ServiceNow &amp; SharePoint KB Migration</h3>
+          <p>Auditing, restructuring, and migrating enterprise knowledge repositories for fast technician search and self-service deflection.</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>ITSM SOP &amp; Runbook Standardization</h3>
+          <p>Converting raw engineering notes and recurring support tickets into uniform, compliant Standard Operating Procedures.</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>Taxonomy &amp; Governance Cleanup</h3>
+          <p>Eliminating duplicate/outdated articles, standardizing templates, and aligning metadata tagging across enterprise environments.</p>
+        </article>
+        <article class="card">
+          <span class="num">04</span>
+          <h3>Tier 1 / Tier 2 Support Enablement</h3>
+          <p>Translating complex technical workflows into clear, user-ready troubleshooting guides that reduce ticket escalations.</p>
+        </article>
+      </div>
+    </div>
+  </section>
 
-        <!-- Operating Principles -->
-        <section class="stats-bar">
-            <div class="container stats-grid">
-                <div class="stat-item"><span class="stat-number">Evidence</span><span class="stat-label">Before Conclusions</span></div>
-                <div class="stat-item"><span class="stat-number">Defined</span><span class="stat-label">Scope Before Work</span></div>
-                <div class="stat-item"><span class="stat-number">Source-Cited</span><span class="stat-label">Research & Findings</span></div>
-                <div class="stat-item"><span class="stat-number">Fit First</span><span class="stat-label">Before Introduction</span></div>
-            </div>
-        </section>
+  <section class="block alt" id="background" aria-labelledby="bg-h">
+    <div class="wrap">
+      <p class="eyebrow">Verified Background &amp; Differentiators</p>
+      <h2 id="bg-h">Hands-on experience, flexible engagement</h2>
+      <ul class="facts">
+        <li><strong>Four years</strong> of hands-on enterprise IT knowledge-base architecture and standardization in ServiceNow and SharePoint supporting high-volume defense IT operations at Fort Knox, backed by prior Tier 1 IT Support experience and a Bachelor of Business Administration (BBA).</li>
+        <li><strong>U.S. Citizen</strong> with prior DoD Secret clearance eligibility history.</li>
+        <li><strong>Agile B2B Engagement Model:</strong> Active Wyoming LLC | Form W-9 Ready | Available for deliverable-based Statements of Work (SOW) or flexible remote C2C engagements (15&ndash;30 hrs/week).</li>
+      </ul>
+    </div>
+  </section>
+</main>
 
-        <!-- Research Services -->
-        <section id="services" class="services container">
-            <h2 class="section-title">Two Research Lanes. One Standard.</h2>
-            <p class="section-subtitle">Elite Q Solutions works from evidence, defined scope, and clear boundaries. We do not force every problem into the same service.</p>
-            <div class="grid">
-                <div class="service-card">
-                    <div class="icon">A.</div>
-                    <h3>Business Research & Opportunity Qualification</h3>
-                    <p>Research measurable operating friction, organize public and client-provided evidence, and determine whether a specialized technology or service provider may be a legitimate fit.</p>
-                    <p style="margin-top:1rem;"><strong>Current research areas:</strong> SaaS and vendor spend, procurement complexity, renewals, purchasing workflows, and other evidence-backed operational inefficiencies.</p>
-                </div>
-                <div class="service-card">
-                    <div class="icon">B.</div>
-                    <h3>Source-Cited Public-Record Research</h3>
-                    <p>Defined-scope research briefs built from retrievable public sources and authorized client-provided materials, with each material finding traceable for independent review.</p>
-                    <p style="margin-top:1rem;"><a href="attorneys.html" style="color:var(--accent-primary);font-weight:600;">View the attorney/SFIR service &rarr;</a></p>
-                </div>
-            </div>
-        </section>
-        <!-- How We Work -->
-        <section id="methodology" class="methodology">
-            <div class="container">
-                <h2 class="section-title">How We Work</h2>
-                <div class="methodology-content">
-                    <p class="large-text">Research first. Qualification second. Action only when the evidence supports it.</p>
-                    <ul class="truth-list">
-                        <li><strong>1. Define the Question</strong> Identify the decision, business problem, research target, or evidence gap before work begins.</li>
-                        <li><strong>2. Gather Verifiable Evidence</strong> Use public records and authorized client-provided materials. Separate facts from assumptions and unknowns.</li>
-                        <li><strong>3. Test Fit</strong> Determine whether the evidence supports a direct research deliverable, further investigation, or a qualified introduction to a specialized provider.</li>
-                        <li><strong>4. Preserve Traceability</strong> Document sources, limits, open questions, and the basis for any next step.</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <!-- Boundaries -->
-        <section class="services container">
-            <h2 class="section-title">Clear Boundaries</h2>
-            <p class="section-subtitle">Credibility depends on being explicit about what the evidence does and does not support.</p>
-            <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr));">
-                <div class="service-card"><h3>No Invented Results</h3><p>We do not manufacture client history, savings, outcomes, credentials, partnerships, or certainty that has not been verified.</p></div>
-                <div class="service-card"><h3>No Forced Vendor Fit</h3><p>A researched problem does not automatically justify a referral. Need, authority, timing, fit, consent, and provider criteria must still be established.</p></div>
-                <div class="service-card"><h3>No Regulated-Service Pretending</h3><p>Elite Q Solutions is not a law firm, licensed private-investigation agency, financial auditor, certification body, or forensic laboratory.</p></div>
-                <div class="service-card"><h3>Data Minimization</h3><p>Use only the information needed for the defined research question, with clear source and authorization boundaries.</p></div>
-            </div>
-        </section>
-        <!-- About -->
-        <section id="about" class="about">
-            <div class="about-card">
-                <p>"Evidence first. Clear scope. Traceable findings. No claim beyond what the record supports."</p>
-                <div class="badges">
-                    <div class="badge-item">RESEARCH<span>Defined Questions</span></div>
-                    <div class="badge-item">TRACEABILITY<span>Retrievable Sources</span></div>
-                    <div class="badge-item">QUALIFICATION<span>Fit Before Action</span></div>
-                    <div class="badge-item" style="border-color:var(--accent-primary);color:var(--accent-primary);">BOUNDARIES<span style="color:var(--accent-primary);">No Overclaiming</span></div>
-                </div>
-            </div>
-        </section>
-
-        <!-- General Inquiry -->
-        <section id="contact" class="cta-section">
-            <div class="cta-card">
-                <h2>Start With the Problem</h2>
-                <p style="margin-bottom:2rem;">Tell us what you are trying to understand or improve. We will determine whether the request fits a defined Elite Q research service or requires a different specialist.</p>
-                <form class="contact-form" id="general-inquiry-form" action="https://formspree.io/f/mwvdvljg" method="POST">
-                    <input type="hidden" name="_subject" value="[Elite Q] New General Inquiry">
-                    <input type="hidden" name="_replyto" value="">
-                    <input type="hidden" name="_next" value="suppress">
-                    <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;">
-                        <input type="text" name="full_name" placeholder="Your Full Name" required autocomplete="name">
-                        <input type="text" name="organization" placeholder="Company / Organization" autocomplete="organization">
-                    </div>
-                    <input type="email" id="inq-email" name="email" placeholder="Professional Email Address" required autocomplete="email">
-                    <select name="inquiry_type" style="width:100%;padding:1.2rem;background:var(--bg-alt);border:1px solid var(--glass-border);border-radius:4px;color:var(--text-main);font-family:var(--font-body);font-size:1rem;" required>
-                        <option value="" disabled selected>What can we help you with?</option>
-                        <option value="business_research">Business Research / Operational Inefficiency</option>
-                        <option value="opportunity_qualification">Opportunity Qualification / Partner Fit</option>
-                        <option value="public_record_research">Source-Cited Public-Record Research</option>
-                        <option value="attorney_sfir">Attorney / SFIR Service</option>
-                        <option value="other">Other</option>
-                    </select>
-                    <textarea name="description" placeholder="Briefly describe the problem, decision, or research question. Please do not include sensitive information at this stage." rows="5" required></textarea>
-                    <label style="display:flex;gap:1rem;align-items:flex-start;text-align:left;cursor:pointer;">
-                        <input type="checkbox" name="scope_acknowledged" required style="width:auto;margin-top:5px;flex-shrink:0;">
-                        <span style="font-size:0.85rem;color:var(--text-muted);line-height:1.6;">I understand this form requests an initial scope review only. Elite Q Solutions will not begin work, make a referral, or provide a regulated professional service merely because this form is submitted.</span>
-                    </label>
-                    <button type="submit" class="btn-primary w-100" id="inq-submit" style="margin-top:1rem;">Submit Inquiry</button>
-                    <p class="disclaimer" id="inq-error-msg" style="display:none;color:var(--alert-red);">Something went wrong. Please email us directly at qualla.t@eliteqsolutions.com.</p>
-                </form>
-                <div id="inq-confirmation" style="display:none;padding:2rem;text-align:center;">
-                    <h3 style="margin-bottom:1rem;">Thank you.</h3>
-                    <p style="color:var(--text-muted);line-height:1.8;">Your inquiry has been received. We will review the request and determine the appropriate next step.</p>
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <footer>
-        <div class="container footer-content">
-            <div class="logo" style="justify-content: center; margin-bottom: 1rem;">
-                Elite Q <span>Solutions</span>
-            </div>
-            <div class="social-links">
-                <a href="terms.html">Terms</a>
-                <a href="privacy.html">Privacy</a>
-                <a href="mailto:qualla.t@eliteqsolutions.com">qualla.t@eliteqsolutions.com</a>
-                <a href="https://linkedin.com/in/qualla-t" target="_blank" rel="noopener">LinkedIn</a>
-            </div>
-            <p>&copy; 2026 Elite Q Solutions LLC. All Rights Reserved.</p>
-            <p style="font-size:0.75rem;color:var(--text-muted);margin-top:1.5rem;max-width:620px;margin-left:auto;margin-right:auto;line-height:1.6;">
-                Disclaimer: Elite Q Solutions LLC is a technology-enabled research and opportunity-qualification company. We do not operate as a licensed private investigation agency, law firm, financial auditor, forensic laboratory, certification body, or regulated professional service. Research is based on public and authorized client-provided information, with scope and limitations defined before work begins.
-            </p>
-        </div>
-    </footer>
-
-    <script>
-    (function () {
-        var form = document.getElementById('general-inquiry-form');
-        var confirmation = document.getElementById('inq-confirmation');
-        var submitBtn = document.getElementById('inq-submit');
-        var errorMsg = document.getElementById('inq-error-msg');
-
-        if (!form) return;
-
-        var emailInput = document.getElementById('inq-email');
-        var replyToInput = form.querySelector('input[name="_replyto"]');
-        if (emailInput && replyToInput) {
-            emailInput.addEventListener('input', function () {
-                replyToInput.value = emailInput.value;
-            });
-        }
-
-        form.addEventListener('submit', function (e) {
-            e.preventDefault();
-            submitBtn.textContent = 'Sending…';
-            submitBtn.disabled = true;
-            if (errorMsg) errorMsg.style.display = 'none';
-
-            var data = new FormData(form);
-            fetch(form.action, {
-                method: 'POST',
-                body: data,
-                headers: { 'Accept': 'application/json' }
-            })
-            .then(function (response) {
-                if (response.ok) {
-                    form.style.display = 'none';
-                    if (confirmation) { confirmation.style.display = 'block'; }
-                } else {
-                    throw new Error('Submission error');
-                }
-            })
-            .catch(function (err) {
-                submitBtn.textContent = 'Submit Inquiry';
-                submitBtn.disabled = false;
-                if (errorMsg) errorMsg.style.display = 'block';
-            });
-        });
-
-        // Select styling
-        document.querySelectorAll('select').forEach(function (sel) {
-            sel.addEventListener('focus', function () { this.style.borderColor = 'var(--accent-primary)'; });
-            sel.addEventListener('blur', function () { this.style.borderColor = 'var(--glass-border)'; });
-        });
-    }());
-    </script>
+<footer>
+  <div class="wrap">
+    <div>
+      <strong>Elite Q Solutions LLC</strong> | Wyoming, USA
+    </div>
+    <div>
+      <a href="mailto:qualla.t@eliteqsolutions.com">qualla.t@eliteqsolutions.com</a> |
+      <a href="https://www.linkedin.com/in/qualla-t" target="_blank" rel="noopener noreferrer">linkedin.com/in/qualla-t</a>
+    </div>
+    <p class="copy">&copy; 2026 Elite Q Solutions LLC. All Rights Reserved.</p>
+  </div>
+</footer>
 
 </body>
 </html>
